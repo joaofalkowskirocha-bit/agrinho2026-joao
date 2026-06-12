@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h2>Agro<span>Sustentável</span></h2>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#pilares">Pilares</a></li>
+                    <li><a href="#calculadora">Simulador</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Agro Forte, Futuro Sustentável</h1>
+            <p>O equilíbrio perfeito entre a alta produtividade no campo e a preservação do meio ambiente.</p>
+            <a href="#pilares" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="pilares" class="pilares-section">
+        <div class="container">
+            <h2 class="section-title">Nossos Pilares de Equilíbrio</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Produção Eficiente</h3>
+                    <p>Uso de tecnologias de precisão para maximizar a colheita por hectare, reduzindo o desperdício de recursos naturais.</p>
+                </div>
+                <div class="card">
+                    <h3>Preservação Ativa</h3>
+                    <p>Manejo correto do solo, rotação de culturas e proteção de fontes de água e frentes de biodiversidade.</p>
+                </div>
+                <div class="card">
+                    <h3>Tecnologia Verde</h3>
+                    <p>Bioinsumos, energia solar nas fazendas e maquinários com baixa emissão de carbono liderando o futuro.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculadora" class="calc-section">
+        <div class="container calc-container">
+            <h2>Simulador de Práticas Sustentáveis</h2>
+            <p>Selecione as práticas que você deseja adotar na sua propriedade e veja o nível de sustentabilidade estimado:</p>
+            
+            <div class="form-group">
+                <label><input type="checkbox" id="pratica1" value="30"> Uso de Energia Solar / Renovável (+30%)</label>
+                <label><input type="checkbox" id="pratica2" value="25"> Rotação de Culturas e Plantio Direto (+25%)</label>
+                <label><input type="checkbox" id="pratica3" value="25"> Substituição por Bioinsumos / Orgânicos (+25%)</label>
+                <label><input type="checkbox" id="pratica4" value="20"> Monitoramento de Irrigação por Gotejamento (+20%)</label>
+            </div>
+
+            <button id="btn-calcular" class="btn">Calcular Índice</button>
+
+            <div id="resultado" class="resultado-box hidden">
+                <h3>Resultado do Seu Agro:</h3>
+                <div class="barra-progresso">
+                    <div id="progresso" class="progresso"></div>
+                </div>
+                <p id="texto-resultado"></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AgroSustentável. Cultivando o amanhã, protegendo o hoje.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
